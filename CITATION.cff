@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark, please cite it as below."
+title: "HDQS: Healthcare Data Quality System - Reference Prototype and Synthetic Multi-Payer Benchmark"
+authors:
+  - family-names: Sharma
+    given-names: Prashant
+    orcid: "https://orcid.org/0009-0007-8783-2959"
+version: 3.1.0
+date-released: 2026-12-10
+license: MIT
+doi: "10.5281/zenodo.XXXXXXX"
+repository-code: "https://github.com/<your-username>/hdqs"
+keywords: [healthcare data quality, claims validation, anomaly detection, bi-temporal, Medicaid, isolation forest]

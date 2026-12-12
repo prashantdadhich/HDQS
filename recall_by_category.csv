@@ -1,0 +1,106 @@
+seed,category,method,recall
+0,structural,B1 Static rules,0.021434460016488046
+0,structural,B4 Isolation Forest,0.13190436933223412
+0,structural,HDQS integrated,1.0
+0,referential,B1 Static rules,1.0
+0,referential,B4 Isolation Forest,0.07520661157024794
+0,referential,HDQS integrated,1.0
+0,temporal,B1 Static rules,1.0
+0,temporal,B4 Isolation Forest,0.06618819776714513
+0,temporal,HDQS integrated,1.0
+0,financial,B1 Static rules,1.0
+0,financial,B4 Isolation Forest,1.0
+0,financial,HDQS integrated,1.0
+0,duplicate,B1 Static rules,0.9937254901960785
+0,duplicate,B4 Isolation Forest,0.10823529411764705
+0,duplicate,HDQS integrated,0.9937254901960785
+0,payer,B1 Static rules,0.01650943396226415
+0,payer,B4 Isolation Forest,0.22641509433962265
+0,payer,HDQS integrated,1.0
+0,drift,B1 Static rules,0.010770505385252692
+0,drift,B4 Isolation Forest,0.9403479701739851
+0,drift,HDQS integrated,0.7191383595691798
+1,structural,B1 Static rules,0.013798701298701298
+1,structural,B4 Isolation Forest,0.16314935064935066
+1,structural,HDQS integrated,1.0
+1,referential,B1 Static rules,1.0
+1,referential,B4 Isolation Forest,0.06921241050119331
+1,referential,HDQS integrated,1.0
+1,temporal,B1 Static rules,1.0
+1,temporal,B4 Isolation Forest,0.07326578332034295
+1,temporal,HDQS integrated,1.0
+1,financial,B1 Static rules,1.0
+1,financial,B4 Isolation Forest,0.9975124378109452
+1,financial,HDQS integrated,1.0
+1,duplicate,B1 Static rules,0.9912420382165605
+1,duplicate,B4 Isolation Forest,0.09713375796178345
+1,duplicate,HDQS integrated,0.9912420382165605
+1,payer,B1 Static rules,0.012145748987854251
+1,payer,B4 Isolation Forest,0.23481781376518218
+1,payer,HDQS integrated,1.0
+1,drift,B1 Static rules,0.011389521640091117
+1,drift,B4 Isolation Forest,0.9309035687167806
+1,drift,HDQS integrated,0.7441154138192863
+2,structural,B1 Static rules,0.009411764705882352
+2,structural,B4 Isolation Forest,0.15529411764705883
+2,structural,HDQS integrated,1.0
+2,referential,B1 Static rules,1.0
+2,referential,B4 Isolation Forest,0.07971586424625099
+2,referential,HDQS integrated,1.0
+2,temporal,B1 Static rules,1.0
+2,temporal,B4 Isolation Forest,0.07081038552321008
+2,temporal,HDQS integrated,1.0
+2,financial,B1 Static rules,1.0
+2,financial,B4 Isolation Forest,0.9991935483870967
+2,financial,HDQS integrated,1.0
+2,duplicate,B1 Static rules,0.9946564885496183
+2,duplicate,B4 Isolation Forest,0.0900763358778626
+2,duplicate,HDQS integrated,0.9946564885496183
+2,payer,B1 Static rules,0.014119601328903655
+2,payer,B4 Isolation Forest,0.2815614617940199
+2,payer,HDQS integrated,1.0
+2,drift,B1 Static rules,0.009615384615384616
+2,drift,B4 Isolation Forest,0.9455128205128205
+2,drift,HDQS integrated,0.7219551282051282
+3,structural,B1 Static rules,0.011345218800648298
+3,structural,B4 Isolation Forest,0.15153970826580226
+3,structural,HDQS integrated,1.0
+3,referential,B1 Static rules,1.0
+3,referential,B4 Isolation Forest,0.06476030277544155
+3,referential,HDQS integrated,1.0
+3,temporal,B1 Static rules,1.0
+3,temporal,B4 Isolation Forest,0.08084772370486656
+3,temporal,HDQS integrated,1.0
+3,financial,B1 Static rules,1.0
+3,financial,B4 Isolation Forest,1.0
+3,financial,HDQS integrated,1.0
+3,duplicate,B1 Static rules,0.9951612903225806
+3,duplicate,B4 Isolation Forest,0.10241935483870968
+3,duplicate,HDQS integrated,0.9951612903225806
+3,payer,B1 Static rules,0.011075949367088608
+3,payer,B4 Isolation Forest,0.19541139240506328
+3,payer,HDQS integrated,1.0
+3,drift,B1 Static rules,0.014802631578947368
+3,drift,B4 Isolation Forest,0.9424342105263158
+3,drift,HDQS integrated,0.7055921052631579
+4,structural,B1 Static rules,0.008333333333333333
+4,structural,B4 Isolation Forest,0.15075757575757576
+4,structural,HDQS integrated,1.0
+4,referential,B1 Static rules,1.0
+4,referential,B4 Isolation Forest,0.07125103562551781
+4,referential,HDQS integrated,1.0
+4,temporal,B1 Static rules,1.0
+4,temporal,B4 Isolation Forest,0.07455803228285934
+4,temporal,HDQS integrated,1.0
+4,financial,B1 Static rules,1.0
+4,financial,B4 Isolation Forest,1.0
+4,financial,HDQS integrated,1.0
+4,duplicate,B1 Static rules,0.9942763695829926
+4,duplicate,B4 Isolation Forest,0.07931316434995912
+4,duplicate,HDQS integrated,0.9942763695829926
+4,payer,B1 Static rules,0.010475423045930701
+4,payer,B4 Isolation Forest,0.23932312651087834
+4,payer,HDQS integrated,1.0
+4,drift,B1 Static rules,0.01066447908121411
+4,drift,B4 Isolation Forest,0.9491386382280558
+4,drift,HDQS integrated,0.7005742411812962

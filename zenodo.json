@@ -1,0 +1,9 @@
+{
+  "title": "HDQS: Healthcare Data Quality System - Reference Prototype and Synthetic Multi-Payer Benchmark",
+  "upload_type": "software",
+  "description": "Reference implementation and reproducible synthetic benchmark for a payer-aware, bi-temporal, AI-assisted healthcare data quality architecture. Fully synthetic data; no PHI.",
+  "creators": [{"name": "Sharma, Prashant", "orcid": "0009-0007-8783-2959"}],
+  "license": "MIT",
+  "version": "3.1.0",
+  "keywords": ["healthcare data quality", "claims validation", "anomaly detection", "bi-temporal", "Medicaid"]
+}
